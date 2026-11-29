@@ -54,6 +54,6 @@
 
 ## 许可与致谢
 
-许可尚待维护者确认，见 [LICENSE](LICENSE)。建议考虑 MIT；确认之前不声明已授予 MIT 许可。许可选择可参考 [GitHub 官方说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)。
+本仓库的启动器脚本与文档采用 [MIT 许可](LICENSE)。
 
 本项目是独立的辅助脚本，不是浙江大学或 zju-connect 上游的官方发布。上游客户端及其文档由 [Mythologyli/zju-connect](https://github.com/Mythologyli/zju-connect) 维护，遵循其自身许可；本仓库不重新分发其二进制文件。
