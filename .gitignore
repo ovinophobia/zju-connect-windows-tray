@@ -1,0 +1,57 @@
+# Local VPN configuration, sessions and credentials (at any depth)
+config.toml
+config*.toml
+client_data*.json
+*.local.toml
+*.local.json
+.env
+.env.*
+!.env.example
+credentials*
+*secret*
+*token*
+*.pem
+*.key
+*.pfx
+*.p12
+graph_code*
+*captcha*
+cookies*
+session*
+
+# Logs, runtime and caches
+*.log
+*.log.*
+logs/
+cache/
+data/
+runtime/
+tmp/
+temp/
+*.pid
+*.dmp
+
+# Upstream executables, compiled builds and distribution archives
+*.exe
+*.dll
+*.msi
+*.pdb
+*.zip
+*.7z
+*.rar
+bin/
+obj/
+build/
+dist/
+
+# Editor / OS files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
